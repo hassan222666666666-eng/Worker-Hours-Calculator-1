@@ -1,0 +1,2 @@
+- [Payroll data privacy](payroll-data-privacy.md) — keep worker names, hours, and rates browser-only unless the user asks for shared storage.
+- [Cutoff-day missing checkout](cutoff-day-missing-checkout.md) — use HH:MM manual entry, English digits, no date field, and one selected worker at a time.
